@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optimization-engine"
+version = "0.1.0"
+description = "Battery/EV scheduling against electricity prices via linear programming"
+requires-python = ">=3.11"
+dependencies = [
+    "scipy>=1.14",
+    "numpy>=2.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["optimization_engine*"]

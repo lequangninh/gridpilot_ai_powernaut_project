@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "device-simulator"
+version = "0.1.0"
+description = "Energy digital twin: simulated solar, battery, EV charger, heat pump and meter devices"
+requires-python = ">=3.11"
+dependencies = [
+    "shared-schemas",
+]
+
+[tool.setuptools.packages.find]
+include = ["device_simulator*"]

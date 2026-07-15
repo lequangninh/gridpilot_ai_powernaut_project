@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.egg
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Env
+.env
+.env.local
+
+# Docker / OS
+.DS_Store
+Thumbs.db
+
+# Test / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+*.cover
+
+# IDE
+.vscode/
+.idea/
+
+# Project specific files to ignore
+PLAN.md
+gridpilot_ai_powernaut_project.md
